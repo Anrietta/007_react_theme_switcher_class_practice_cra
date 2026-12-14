@@ -1,0 +1,35 @@
+$theme-button-height: 30px
+$theme-button-padding: 4px
+
+.themeButtonContainer
+    margin-left: auto
+
+.themeButton
+    position: relative
+    width: 2 * $theme-button-height  // 60px
+    height: $theme-button-height     // 30px
+    border-radius: 0.5 * $theme-button-height  // 15
+    box-shadow: 0 0 5px 1px lightgrey
+    background-color: black
+    display: flex
+    justify-content: space-between
+    align-items: center
+    padding: 5px
+    font-size: 20px
+    input 
+        position: absolute
+        opacity: 0
+
+    .ball
+        position: absolute
+        width: $theme-button-height - 2 * $theme-button-padding  // 30-8=22
+        height: $theme-button-height - 2 * $theme-button-padding
+        border-radius: 50%
+        background-color: white
+        transition: transform 0.2s linear
+
+    input:checked + .ball 
+        transform: translateX($theme-button-height)  // 30px
+
+    svg
+        color: yellow

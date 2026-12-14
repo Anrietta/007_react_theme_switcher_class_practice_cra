@@ -1,0 +1,9 @@
+- index.js 
+    - App.jsx (ThemeContext.Provider, UserContext.Provider)
+        - Header
+            - ThemeSwitcher (ThemeContext.Consumer)
+            - Greeting (UserContext.Consumer)
+        - UserAccount (UserContext.Consumer)
+            - UserInfo
+            - UserForm
+        - Footer
